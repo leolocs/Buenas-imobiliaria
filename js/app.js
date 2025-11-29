@@ -70,7 +70,7 @@ function criarCardImovel(listaImoveis) {
     return;
   }
 
-  // Opcional: limpa o container antes de preencher
+  // limpa o container antes de preencher
   container.innerHTML = "";
 
   // Percorre a lista de imóveis e cria os cards
@@ -85,7 +85,7 @@ function criarCardImovel(listaImoveis) {
     if (imovel.id !== undefined) {
       cardImovel.setAttribute("data-id", imovel.id);
     }
-
+    
     // Clique no imóvel → vai para a página de detalhes
     cardImovel.addEventListener("click", () => {
       if (imovel.id !== undefined) {
